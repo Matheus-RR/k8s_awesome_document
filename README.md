@@ -878,7 +878,7 @@ Helm 再次成为最受欢迎的打包 Kubernetes 的方法，成为 64% 的用�
 
 - [turbonomic](https://turbonomic.com/product/integrations/kubernetes/)---turbonomic的Kubernetes -as-a- Service (KaaS)管理功能包括支持Amazon弹性容器服务(EKS)、微软Azure Kubernetes服务(AKS)、谷歌Kubernetes引擎(GKE)和关键容器服务(PKS)。自管理Kubernetes优化了性能、效率和遵从性，因此IT组织可以扩展和加速云原生计划。
 
-- [Supergiant](https://supergiant.io/toolkit/)---Supergiant是一个开源的实用程序集合，可以简化Kubernetes集群的安装和管理。Supergiant Kubernetes工具箱是三个独立的应用程序:Control、Analyze和Capacity。从本质上讲，Supergiant是一个微服务应用程序，允许分别使用这三种工具。
+- [ReleaseRun Kubernetes API 弃用检查器](https://releaserun.com/tools/k8s-deprecation-checker/)---浏览器中的 Kubernetes 弃用 API 检查工具。粘贴 YAML 即可检查 Deployment、Ingress、CronJob 等资源是否使用了已废弃或已移除的 apiVersion，并给出升级建议，帮助在集群升级前发现升级风险。
 
 - [Keel](https://keel.sh/)---Keel允许您自动化Kubernetes部署更新，并可以在专用的名称空间中作为Kubernetes服务启动。通过这样的组织，Keel为您的环境引入了最小的负载，并增加了显著的健壮性。Keel通过标签、注释和图表帮助部署Kubernetes服务。您只需要为每个部署或Helm版本指定一个更新策略。只要存储库中有新的应用程序版本，Keel就会自动更新您的环境。
 
